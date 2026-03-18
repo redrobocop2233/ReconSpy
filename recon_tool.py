@@ -18,7 +18,7 @@ except ImportError:
     FIGLET_AVAILABLE = False
 
 __version__ = "1.0.0"
-__author__ = "Security Researcher"
+__author__ = "Biswa"
 __license__ = "MIT"
 
 class ReconSpy:
